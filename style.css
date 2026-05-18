@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  padding: 2%;
+  background-color: #fcf6fa;
+  font-family: sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #7a044f;
+  margin-bottom: 30px;
+}
+
+.container {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+#gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 270px;
+  width: 160px;
+  border: 2px #7a044f solid;
+  border-radius: 8px;
+  background-color: #edcee2;
+  background-size: cover;
+  background-position: center;
+  color: #7a044f;
+  text-align: center;
+  font-size: 130%;
+  font-weight: bold;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.preview {
+  height: 270px;
+  width: 160px;
+  border: 2px #7a044f solid;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.preview:hover {
+  transform: scale(1.05);
+}
